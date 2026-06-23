@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/client/">
+    <Project Path="ClassLibrary1/ClassLibrary1.csproj" Id="1289c1b9-ed27-4f5b-bce4-0066cf089be6" />
+  </Folder>
+  <Folder Name="/common/">
+    <Project Path="Shared.Messaging/Shared.Messaging.csproj" Id="4fc7f6c9-aaf8-4aa9-86fb-98ce6ac15327" />
+  </Folder>
+  <Folder Name="/Gateway/">
+    <Project Path="Gateway/Tracker.Gateway/Tracker.Gateway.csproj" />
+  </Folder>
+  <Folder Name="/Services/">
+    <Project Path="Services/Tracker.Order/Tracker.Order.csproj" />
+    <Project Path="Services/Tracker.Product/Tracker.Product.csproj" />
+  </Folder>
+</Solution>

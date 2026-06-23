@@ -1,0 +1,6 @@
+@Tracker.Gateway_HostAddress = http://localhost:5067
+
+GET {{Tracker.Gateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

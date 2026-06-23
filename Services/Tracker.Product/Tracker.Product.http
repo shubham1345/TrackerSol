@@ -1,0 +1,6 @@
+@Tracker.Product_HostAddress = http://localhost:5194
+
+GET {{Tracker.Product_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
